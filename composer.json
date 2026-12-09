@@ -23,6 +23,9 @@
         "laravel": {
             "providers": [
                 "Agenciafmd\\Leads\\Providers\\LeadServiceProvider"
+            ],
+            "filament-admix-plugins": [
+                "Agenciafmd\\Leads\\LeadsPlugin"
             ]
         }
     }

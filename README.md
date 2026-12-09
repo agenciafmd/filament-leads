@@ -47,19 +47,9 @@ php artisan db:seed --class="Agenciafmd\Leads\Database\Seeders\LeadSeeder"
 
 ## Ativando no painel
 
-Adicione o plugin na config do admix `config/filament-admix.php`:
+O pacote inclui o plugin `LeadsPlugin`. Ele é registrado no painel automaticamente ao instalar o pacote, pelo `extra.laravel.filament-admix-plugins` do `composer.json`, então não é preciso adicioná-lo em `config/filament-admix.php`.
 
-```php
-use Agenciafmd\Leads\LeadsPlugin;
-
-return [
-    'plugins' => [
-        LeadsPlugin::class,
-    ],
-];
-```
-
-Após isso, o menu **Leads** aparecerá no painel, com as páginas de Listar, Criar e Editar. A listagem tem a ação de exportação (CSV e XLSX) no cabeçalho.
+Com o pacote instalado, o menu **Leads** aparecerá no painel, com as páginas de Listar, Criar e Editar. A listagem tem a ação de exportação (CSV e XLSX) no cabeçalho.
 
 ## Configuração
 
