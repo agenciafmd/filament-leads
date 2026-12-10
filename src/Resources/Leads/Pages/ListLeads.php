@@ -20,7 +20,8 @@ final class ListLeads extends ListRecords
     {
         return [
             ExportAction::make()
-                ->exporter(LeadExporter::class),
+                ->exporter(LeadExporter::class)
+                ->label(__('Export')),
             CreateAction::make(),
         ];
     }
