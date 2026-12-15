@@ -36,7 +36,7 @@ final class LeadTools extends ResourceTools
             'email' => ['type' => 'string', 'title' => __('Email'), 'format' => 'email', 'maxLength' => 255],
             'phone' => ['type' => 'string', 'title' => __('Phone'), 'description' => 'Formato brasileiro: (99) 99999-9999.', 'maxLength' => 255],
             'description' => ['type' => 'string', 'title' => __('Description')],
-            'is_active' => ['type' => 'boolean', 'title' => __('Active')],
+            'is_active' => ['type' => 'boolean', 'title' => __('Is active')],
         ];
     }
 
