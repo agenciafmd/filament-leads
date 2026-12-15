@@ -6,6 +6,7 @@ namespace Agenciafmd\Leads\Resources\Leads\Schemas;
 
 use Agenciafmd\Admix\Resources\Infolists\Components\DateTimeEntry;
 use Agenciafmd\Leads\Services\LeadService;
+use Filament\Forms\Components\KeyValue;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
@@ -50,8 +51,13 @@ final class LeadForm
                                         JS))
                                         ->maxLength(255),
                                     Textarea::make('description')
-                                        ->translateLabel()
+                                        ->label(__('Message'))
                                         ->rows(5)
+                                        ->columnSpanFull(),
+                                    KeyValue::make('fields')
+                                        ->translateLabel()
+                                        ->keyLabel(__('Field'))
+                                        ->valueLabel(__('Value'))
                                         ->columnSpanFull(),
                                 ])
                                 ->collapsible()

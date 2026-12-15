@@ -28,7 +28,8 @@
                 "Agenciafmd\\Leads\\LeadsPlugin"
             ],
             "axon-tools": [
-                "Agenciafmd\\Leads\\Axon\\LeadTools"
+                "Agenciafmd\\Leads\\Axon\\LeadTools",
+                "Agenciafmd\\Leads\\Axon\\LeadsBreakdownTool"
             ]
         }
     },

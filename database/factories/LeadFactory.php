@@ -18,6 +18,15 @@ final class LeadFactory extends Factory
 
     public function definition(): array
     {
+        $fields = [
+            'empreendimento' => fake()->words(3, true),
+            'politica_de_privacidade' => 'Sim',
+            'utm_source' => fake()->randomElement(['google', 'facebook', 'instagram']),
+            'utm_medium' => fake()->randomElement(['cpc', 'social', 'email']),
+            'utm_campaign' => fake()->slug(3),
+            'utm_content' => fake()->slug(4),
+        ];
+
         return [
             'is_active' => fake()->boolean(),
             'source' => fake()->word(),
@@ -25,6 +34,7 @@ final class LeadFactory extends Factory
             'email' => fake()->safeEmail(),
             'phone' => fake()->phoneNumber(),
             'description' => fake()->paragraph(),
+            'fields' => $fields,
         ];
     }
 }

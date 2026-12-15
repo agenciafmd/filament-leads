@@ -29,7 +29,12 @@ final class LeadExporter extends Exporter
             ExportColumn::make('source')
                 ->label(__('Source')),
             ExportColumn::make('description')
-                ->label(__('Description')),
+                ->label(__('Message')),
+            ExportColumn::make('fields')
+                ->label(__('Fields'))
+                ->state(static fn (Lead $record): string => collect($record->fields ?? [])
+                    ->map(static fn (mixed $value, string $key): string => "{$key}: {$value}")
+                    ->implode("\n")),
             ExportColumn::make('is_active')
                 ->label(__('Is active'))
                 ->formatStateUsing(fn (string $state): string => match ($state) {
