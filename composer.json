@@ -26,7 +26,13 @@
             ],
             "filament-admix-plugins": [
                 "Agenciafmd\\Leads\\LeadsPlugin"
+            ],
+            "axon-tools": [
+                "Agenciafmd\\Leads\\Axon\\LeadTools"
             ]
         }
+    },
+    "suggest": {
+        "agenciafmd/filament-axon": "Publica o CRUD de leads no agente do admix."
     }
 }
