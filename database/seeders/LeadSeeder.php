@@ -7,6 +7,7 @@ namespace Agenciafmd\Leads\Database\Seeders;
 use Agenciafmd\Leads\Database\Factories\LeadFactory;
 use Agenciafmd\Leads\Models\Lead;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 
 final class LeadSeeder extends Seeder
 {
@@ -15,8 +16,8 @@ final class LeadSeeder extends Seeder
         Lead::query()
             ->truncate();
 
-        LeadFactory::new()
-            ->count(50)
-            ->create();
+        DB::transaction(static fn () => LeadFactory::new()
+            ->count(5000)
+            ->create());
     }
 }
