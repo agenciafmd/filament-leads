@@ -27,6 +27,8 @@ final class LeadFactory extends Factory
             'utm_content' => fake()->slug(4),
         ];
 
+        $createdAt = fake()->dateTimeBetween(now()->subYear(), now());
+
         return [
             'is_active' => fake()->boolean(),
             'source' => fake()->word(),
@@ -35,6 +37,8 @@ final class LeadFactory extends Factory
             'phone' => fake()->phoneNumber(),
             'description' => fake()->paragraph(),
             'fields' => $fields,
+            'created_at' => $createdAt,
+            'updated_at' => $createdAt,
         ];
     }
 }
