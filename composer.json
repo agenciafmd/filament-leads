@@ -30,6 +30,9 @@
             "axon-tools": [
                 "Agenciafmd\\Leads\\Axon\\LeadTools",
                 "Agenciafmd\\Leads\\Axon\\LeadsBreakdownTool"
+            ],
+            "axon-skills": [
+                "Agenciafmd\\Leads\\Axon\\LeadsReportSkill"
             ]
         }
     },
